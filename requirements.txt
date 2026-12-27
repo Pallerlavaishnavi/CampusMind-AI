@@ -1,0 +1,6 @@
+streamlit 
+pymupdf 
+requests 
+pandas 
+openpyxl 
+psutil 
